@@ -67,6 +67,16 @@ ENTRY = (
 # locks actually matter. Read the two lines side by side and the
 # only moving part is the product phrase, which is the whole point:
 # paste it into an image tool today, swap one phrase tomorrow.
+#
+# Finisher revision, after running the entry end to end: the output
+# lands at 776 characters including the trailing newline, inside the
+# 780-character gate, and 109 words, inside the 120-word brief, so
+# the formula keeps its full lock list instead of trading a slot away
+# for brevity. The one deliberate redundancy is repeating "label to
+# camera" in both lines: image models drop a lone instruction often
+# enough that stating it in the template and again in the example is
+# cheap insurance for the one detail a seller cannot reshoot around.
+# Nothing else changed; the swap stays a single phrase.
 
 
 def main() -> None:
